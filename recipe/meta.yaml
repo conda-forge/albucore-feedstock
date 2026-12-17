@@ -1,5 +1,5 @@
 {% set name = "albucore" %}
-{% set version = "0.3.16" %}
+{% set version = "0.3.17" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/albucore-{{ version }}.tar.gz
-  sha256: 6b4d7f003f12ac548daf21cd1bb2a3427c40c6b08a97fef290fbc716cf98a434
+  sha256: 2ac52ad2da07a8813b0ce05f2a863d85cced20e6095eef696dd089d6124b8e61
 
 build:
   noarch: python
